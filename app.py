@@ -88,7 +88,7 @@ def moviesSad():
 
 @app.route('/movies/disgust', methods = ['GET', 'POST'])
 def moviesDisgust():
-    return render_template("moviesDisgust.html")
+    return render_template("moviesdisgust.html")
 
 @app.route('/movies/happy', methods = ['GET', 'POST'])
 def moviesHappy():
